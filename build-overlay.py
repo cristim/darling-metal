@@ -7,7 +7,7 @@ def head(path): return subprocess.check_output(['git','-C',str(path),'rev-parse'
 def clean(path):
     if subprocess.check_output(['git','-C',str(path),'status','--porcelain','--untracked-files=all'],text=True).strip(): raise RuntimeError('dirty committed source: '+str(path))
 for repo in [source,source/'deps/mslc',source/'deps/indium']: clean(repo)
-if head(source)!='a3f12e0a7d749523a96793c423c6a3b8c7c92fee': raise RuntimeError('wrong Metal source pin')
+if head(source)!='c637fcd1db97c5ac5b27005194754fabb0b0ff2c': raise RuntimeError('wrong Metal source pin')
 if head(source/'deps/mslc')!='c7452343277543e31533d57e4209d9903a97b45f': raise RuntimeError('wrong compiler pin')
 if head(source/'deps/indium')!='541f353fa335373ee06f022826673053919260b1': raise RuntimeError('wrong Indium pin')
 lines=subprocess.check_output(['ninja','-C',str(build),'-t','commands','Metal'],text=True).splitlines()

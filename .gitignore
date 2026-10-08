@@ -2,3 +2,5 @@ __pycache__/
 *.o
 graphics
 reflection
+reflection-candidate
+reflection-published
