@@ -5,8 +5,9 @@ source=root/'metal-latest-mslc'; out=root/'latest-source-build'
 out.mkdir(exist_ok=True); (out/'objects').mkdir(exist_ok=True)
 def head(path): return subprocess.check_output(['git','-C',str(path),'rev-parse','HEAD'],text=True).strip()
 def clean(path):
-    if subprocess.check_output(['git','-C',str(path),'status','--porcelain','--untracked-files=no'],text=True).strip(): raise RuntimeError('dirty committed source: '+str(path))
+    if subprocess.check_output(['git','-C',str(path),'status','--porcelain','--untracked-files=all'],text=True).strip(): raise RuntimeError('dirty committed source: '+str(path))
 for repo in [source,source/'deps/mslc',source/'deps/indium']: clean(repo)
+if head(source)!='a3f12e0a7d749523a96793c423c6a3b8c7c92fee': raise RuntimeError('wrong Metal source pin')
 if head(source/'deps/mslc')!='c7452343277543e31533d57e4209d9903a97b45f': raise RuntimeError('wrong compiler pin')
 if head(source/'deps/indium')!='541f353fa335373ee06f022826673053919260b1': raise RuntimeError('wrong Indium pin')
 lines=subprocess.check_output(['ninja','-C',str(build),'-t','commands','Metal'],text=True).splitlines()
@@ -15,9 +16,11 @@ def tokens(line):
     if '&&' in args: args=args[args.index('&&')+1:]
     if '&&' in args: args=args[:args.index('&&')]
     if not args or pathlib.Path(args[0]).name not in ['clang','clang++']: return []
+    return args
+
+def validate_arch(args):
     if '-arch' in args and args[args.index('-arch')+1]!='arm64': raise RuntimeError('wrong architecture')
     if '-target' in args and not args[args.index('-target')+1].startswith('aarch64-apple-darwin'): raise RuntimeError('wrong target')
-    return args
 
 def mapped(arg):
     for part in ['src/Metal','include','private-include','deps/mslc']:
@@ -29,6 +32,7 @@ for line in lines:
     if '-c' not in args: continue
     original=args[args.index('-c')+1]
     if not original.startswith(str(donor/'src/Metal')) and not original.startswith(str(donor/'deps/mslc/src')): continue
+    validate_arch(args)
     oldobj=args[args.index('-o')+1]
     base=pathlib.Path(oldobj).name
     if base in basenames: raise RuntimeError('duplicate object basename')
@@ -56,6 +60,7 @@ for name in ['libmslc.dylib','Metal']:
     line=next(l for l in lines if ' -o src/external/metal/'+name+' ' in l)
     args=tokens(line); result=[]; i=0
     if not args: raise RuntimeError('unsupported donor linker')
+    validate_arch(args)
     while i<len(args):
         a=args[i]
         if a=='-o': result+=['-o',str(out/name)]; i+=2; continue

@@ -23,14 +23,17 @@ int main(int argc,char **argv) { @autoreleasepool {
  id<MTLBuffer> matrix=[device newBufferWithBytes:identity length:sizeof(identity) options:MTLResourceStorageModeShared];
  id<MTLBuffer> coords=[device newBufferWithBytes:coordinates length:sizeof(coordinates) options:MTLResourceStorageModeShared];
  id<MTLBuffer> colors[2]={[device newBufferWithBytes:red length:sizeof(red) options:MTLResourceStorageModeShared],[device newBufferWithBytes:white length:sizeof(white) options:MTLResourceStorageModeShared]};
+ fixtureCheck(vertices&&matrix&&coords&&colors[0]&&colors[1],"buffers");
  MTLTextureDescriptor *sampleDesc=[MTLTextureDescriptor texture2DDescriptorWithPixelFormat:MTLPixelFormatRGBA8Unorm width:2 height:2 mipmapped:NO];
  sampleDesc.usage=MTLTextureUsageShaderRead; sampleDesc.storageMode=MTLStorageModeShared;
  id<MTLTexture> sample=[device newTextureWithDescriptor:sampleDesc];
+ fixtureCheck(sample!=nil,"sample texture");
  unsigned char blue[]={0,0,255,255,0,0,255,255,0,0,255,255,0,0,255,255};
  [sample replaceRegion:MTLRegionMake2D(0,0,2,2) mipmapLevel:0 withBytes:blue bytesPerRow:8];
  id<MTLCommandQueue> queue=[device newCommandQueue]; fixtureCheck(queue!=nil,"queue");
  for(unsigned mode=0;mode<2;mode++) {
   MTLRenderPipelineDescriptor *pd=[MTLRenderPipelineDescriptor new];
+  fixtureCheck(pd!=nil,"pipeline descriptor");
   pd.vertexFunction=functions[mode*2]; pd.fragmentFunction=functions[mode*2+1]; pd.rasterSampleCount=1;
   pd.colorAttachments[0].pixelFormat=MTLPixelFormatRGBA8Unorm;
   id<MTLRenderPipelineState> pipeline=[device newRenderPipelineStateWithDescriptor:pd error:&error];
@@ -42,7 +45,9 @@ int main(int argc,char **argv) { @autoreleasepool {
   pass.colorAttachments[0].texture=target; pass.colorAttachments[0].loadAction=MTLLoadActionClear;
   pass.colorAttachments[0].storeAction=MTLStoreActionStore; pass.colorAttachments[0].clearColor=MTLClearColorMake(0,0,0,1);
   id<MTLCommandBuffer> command=[queue commandBuffer];
+  fixtureCheck(command!=nil,"render command");
   id<MTLRenderCommandEncoder> encoder=[command renderCommandEncoderWithDescriptor:pass];
+  fixtureCheck(encoder!=nil,"render encoder");
   [encoder setRenderPipelineState:pipeline];
   [encoder setViewport:(MTLViewport){0,0,300,200,0,1}];
   [encoder setVertexBuffer:vertices offset:0 atIndex:0]; [encoder setVertexBuffer:matrix offset:0 atIndex:1];
@@ -51,7 +56,9 @@ int main(int argc,char **argv) { @autoreleasepool {
   [encoder drawPrimitives:MTLPrimitiveTypeTriangle vertexStart:0 vertexCount:3];
   [encoder endEncoding]; [command commit]; [command waitUntilCompleted];
   id<MTLBuffer> output=[device newBufferWithLength:300*200*4 options:MTLResourceStorageModeShared];
-  id<MTLCommandBuffer> copy=[queue commandBuffer]; id<MTLBlitCommandEncoder> blit=[copy blitCommandEncoder];
+  fixtureCheck(output!=nil,"output buffer");
+  id<MTLCommandBuffer> copy=[queue commandBuffer]; fixtureCheck(copy!=nil,"copy command");
+  id<MTLBlitCommandEncoder> blit=[copy blitCommandEncoder]; fixtureCheck(blit!=nil,"blit encoder");
   [blit copyFromTexture:target sourceSlice:0 sourceLevel:0 sourceOrigin:MTLOriginMake(0,0,0) sourceSize:MTLSizeMake(300,200,1) toBuffer:output destinationOffset:0 destinationBytesPerRow:1200 destinationBytesPerImage:240000];
   [blit endEncoding]; [copy commit]; [copy waitUntilCompleted];
   const unsigned char *pixels=[output contents]; fixtureCheck(pixels!=NULL,"readback contents"); unsigned correct=0, wrong=0;
