@@ -56,6 +56,22 @@ static bool MTLReadString(NSDictionary* object, NSString* key, NSString*& outVal
 	return true;
 }
 
+static bool MTLReadOptionalString(NSDictionary* object, NSString* key, std::string& outValue) {
+	id value = [object objectForKey: key];
+
+	if (value == nil) {
+		outValue.clear();
+		return true;
+	}
+
+	if (![value isKindOfClass: [NSString class]]) {
+		return false;
+	}
+
+	outValue = [(NSString*)value UTF8String];
+	return true;
+}
+
 static bool MTLReadStageType(NSString* stage, Indium::FunctionType& outType) {
 	if ([stage isEqualToString: @"compute"] || [stage isEqualToString: @"kernel"]) {
 		outType = Indium::FunctionType::Kernel;
@@ -169,6 +185,24 @@ static bool MTLReadBindings(NSArray* bindings, Indium::FunctionReflection& outFu
 			return false;
 		}
 
+		std::string argName;
+		std::string argType;
+		if (!MTLReadOptionalString(object, @"name", argName) ||
+			!MTLReadOptionalString(object, @"type", argType))
+		{
+			outError = MTLReflectionError(@"binding '%@' has non-string name or type", kind);
+			return false;
+		}
+
+		auto pushArgument = [&](Indium::ArgumentKind argKind, std::string typeName) {
+			Indium::ArgumentInfo info;
+			info.kind = argKind;
+			info.index = binding.index;
+			info.name = std::move(argName);
+			info.typeName = std::move(typeName);
+			outFunction.arguments.push_back(std::move(info));
+		};
+
 		if ([kind isEqualToString: @"Buffer"]) binding.type = Indium::BindingType::Buffer;
 		else if ([kind isEqualToString: @"Texture"]) binding.type = Indium::BindingType::Texture;
 		else if ([kind isEqualToString: @"Sampler"]) binding.type = Indium::BindingType::Sampler;
@@ -200,6 +234,7 @@ static bool MTLReadBindings(NSArray* bindings, Indium::FunctionReflection& outFu
 			}
 			binding.type = Indium::BindingType::VertexInput;
 			outFunction.bindings.push_back(binding);
+			pushArgument(Indium::ArgumentKind::VertexInput, std::move(argType));
 			continue;
 		}
 		else if ([kind isEqualToString: @"StageOutput"] || [kind isEqualToString: @"StageInput"]) {
@@ -299,6 +334,13 @@ static bool MTLReadBindings(NSArray* bindings, Indium::FunctionReflection& outFu
 			}
 		}
 		outFunction.bindings.push_back(binding);
+		if (binding.type == Indium::BindingType::Buffer) {
+			pushArgument(Indium::ArgumentKind::Buffer, std::move(argType));
+		} else if (binding.type == Indium::BindingType::Texture) {
+			pushArgument(Indium::ArgumentKind::Texture, std::move(argType));
+		} else if (binding.type == Indium::BindingType::Sampler && embedded == nil) {
+			pushArgument(Indium::ArgumentKind::Sampler, "");
+		}
 	}
 
 	return true;
