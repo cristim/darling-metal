@@ -25,6 +25,7 @@
 #import <Metal/MTLDeviceInfo.h>
 #import <Metal/MTLCompileOptions.h>
 #import <Metal/MTLMSLReflection.h>
+#import <Metal/MTLSourceCompileCache.h>
 #import <Metal/MTLDiagnostics.h>
 #import <Metal/MTLCountersInternal.h>
 #import <Metal/MTLBinaryArchiveInternal.h>
@@ -1334,9 +1335,11 @@ static size_t iosurfacePixelSize(MTLPixelFormat format)
 	}
 	std::vector<const char*> macroNames;
 	std::vector<const char*> macroValues;
+	std::vector<std::pair<std::string, std::string>> macroPairs;
 	for (NSUInteger i = 0; i < macroNameStrings.count; i++) {
 		macroNames.push_back([macroNameStrings[i] UTF8String]);
 		macroValues.push_back([macroValueStrings[i] UTF8String]);
+		macroPairs.emplace_back(macroNames.back(), macroValues.back());
 	}
 	if (!macroNames.empty()) {
 		mslcOptions.macroNames = macroNames.data();
@@ -1344,31 +1347,56 @@ static size_t iosurfacePixelSize(MTLPixelFormat format)
 		mslcOptions.macroCount = macroNames.size();
 	}
 
-	uint8_t* spirv = NULL;
-	size_t spirvSize = 0;
-	char* reflection = NULL;
-	char* diagnostic = NULL;
+	// The same source with the same macros compiles to the same module, so a source seen before is not
+	// compiled again; each call still makes a library of its own from it.
+	static MTLSourceCompileCache* compiled = new MTLSourceCompileCache;
+	NSString* compileFailure = nil;
+	auto compiledSource = compiled->findOrCompile(
+		MTLSourceCompileCache::key(static_cast<const char*>([utf8 bytes]), [utf8 length], macroPairs),
+		[&]() -> std::shared_ptr<const MTLSourceCompileCache::Entry> {
+			uint8_t* spirv = NULL;
+			size_t spirvSize = 0;
+			char* reflection = NULL;
+			char* diagnostic = NULL;
 
-	int translated = mslc->translate(
-		static_cast<const char*>([utf8 bytes]), [utf8 length], &mslcOptions,
-		&spirv, &spirvSize, &reflection, &diagnostic);
+			int translated = mslc->translate(
+				static_cast<const char*>([utf8 bytes]), [utf8 length], &mslcOptions,
+				&spirv, &spirvSize, &reflection, &diagnostic);
 
-	if (translated != 0) {
-		NSString* reason = (diagnostic != NULL)
-			? [NSString stringWithUTF8String: diagnostic]
-			: @"mslc reported a failure with no diagnostic";
+			std::shared_ptr<MTLSourceCompileCache::Entry> entry;
+			if (translated != 0) {
+				compileFailure = (diagnostic != NULL)
+					? [NSString stringWithUTF8String: diagnostic]
+					: @"mslc reported a failure with no diagnostic";
+			} else {
+				entry = std::make_shared<MTLSourceCompileCache::Entry>();
+				if (spirv != NULL) {
+					entry->spirv.assign(spirv, spirv + spirvSize);
+				}
+				if (reflection != NULL) {
+					entry->reflection = reflection;
+				}
+			}
 
+			mslc->free_buffer(spirv);
+			mslc->free_buffer(reflection);
+			mslc->free_buffer(diagnostic);
+			return entry;
+		});
+
+	if (!compiledSource) {
 		if (error) {
 			*error = MSLLibraryError(
-				[NSString stringWithFormat: @"mslc could not compile the source: %@", reason],
+				[NSString stringWithFormat: @"mslc could not compile the source: %@", compileFailure],
 				MTLLibraryErrorCompileFailure);
 		}
-
-		mslc->free_buffer(spirv);
-		mslc->free_buffer(reflection);
-		mslc->free_buffer(diagnostic);
 		return nil;
 	}
+
+	// the entry stays in the cache, so these are only borrowed, as the buffers mslc returned were
+	const uint8_t* spirv = compiledSource->spirv.empty() ? NULL : compiledSource->spirv.data();
+	size_t spirvSize = compiledSource->spirv.size();
+	const char* reflection = compiledSource->reflection.empty() ? NULL : compiledSource->reflection.c_str();
 
 	Indium::LibraryReflection libraryReflection;
 	std::map<std::string, std::string> unusableFunctions;
@@ -1385,9 +1413,6 @@ static size_t iosurfacePixelSize(MTLPixelFormat format)
 				MTLLibraryErrorUnsupported);
 		}
 
-		mslc->free_buffer(spirv);
-		mslc->free_buffer(reflection);
-		mslc->free_buffer(diagnostic);
 		return nil;
 	}
 
@@ -1401,13 +1426,6 @@ static size_t iosurfacePixelSize(MTLPixelFormat format)
 		}
 		[result setUnusableFunctions: reasons];
 	}
-
-	// indium borrows the module and the reflection for the call and nothing
-	// longer, so both go back before the library is handed out rather than after
-	// it is used.
-	mslc->free_buffer(spirv);
-	mslc->free_buffer(reflection);
-	mslc->free_buffer(diagnostic);
 
 	if (!library) {
 		if (error) {
