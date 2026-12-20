@@ -1,0 +1,11 @@
+Setting up a new Darling prefix at /home/cristi/tmp-opencode/metal-resume/latest-source-x11-prefix
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+2026-10-08 11:09:39.766 window[4106584:3e8] DB Error: 1 "no such table: uti"
+2026-10-08 11:09:39.766 window[4106584:3e8] DB Query: select type_identifier from uti inner join uti_tag UT on UT.uti=uti.id where UT.tag = ? and UT.value = ?
+2026-10-08 11:09:39.766 window[4106584:3e8] DB Path: /private/var/db/launchservices.db
+2026-10-08 11:09:39.767 window[4106584:3e8] MapNotify
+2026-10-08 11:09:39.768 window[4106584:3e8] VisibilityNotify
+CAPTURE_READY position-red
+2026-10-08 11:10:56.097 window[4106584:3e8] FocusIn
+INPUT texture-blue
