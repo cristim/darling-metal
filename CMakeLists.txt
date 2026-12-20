@@ -200,6 +200,7 @@ add_framework(MTLSimImplementation
 		system
 		objc
 		Foundation
+		Metal
 )
 
 #

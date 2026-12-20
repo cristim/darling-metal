@@ -2,8 +2,9 @@
 // SPDX-License-Identifier: MPL-2.0
 // The iOS Simulator's render host loads MTLSimImplementation.framework from the private frameworks directory and
 // calls its one exported entry point, init_with_xpc_connection, with the connection that carries the simulated
-// device's Metal traffic. The framework has to exist, export exactly that function, take over a peer connection,
-// and answer a request that expects a reply, so that the caller does not wait for a reply forever. The entry
+// device's Metal traffic. The framework has to exist, export exactly that function, take over a peer connection
+// or a listener, and answer a request that expects a reply (also from a client of the listener), so that the caller
+// does not wait for a reply forever. The entry
 // point rejects a NULL argument and an object that is not a connection.
 #import <Foundation/Foundation.h>
 #import <xpc/xpc.h>
@@ -15,6 +16,19 @@ static int failures;
 #define CHECK(c) do { if (!(c)) { printf("FAIL line %d: %s\n", __LINE__, #c); failures++; } } while (0)
 
 typedef bool (*init_fn)(xpc_connection_t);
+
+static xpc_object_t sendRequest(xpc_connection_t connection, dispatch_queue_t queue, xpc_object_t request) {
+	dispatch_semaphore_t replied = dispatch_semaphore_create(0);
+	__block xpc_object_t result = NULL;
+	xpc_connection_send_message_with_reply(connection, request, queue, ^(xpc_object_t reply) {
+		result = xpc_retain(reply);
+		dispatch_semaphore_signal(replied);
+	});
+	if (dispatch_semaphore_wait(replied, dispatch_time(DISPATCH_TIME_NOW, 30 * NSEC_PER_SEC)) != 0) {
+		return NULL;
+	}
+	return result;
+}
 
 int main(void) {
 	@autoreleasepool {
@@ -72,6 +86,85 @@ int main(void) {
 
 		xpc_connection_cancel(client);
 		xpc_connection_cancel(listener);
+
+		// A listener that is handed over itself serves the clients that connect to it.
+		xpc_connection_t served = xpc_connection_create(NULL, queue);
+		CHECK(init(served));
+		xpc_endpoint_t servedEndpoint = xpc_endpoint_create(served);
+		xpc_connection_t servedClient = xpc_connection_create_from_endpoint(servedEndpoint);
+		xpc_connection_set_event_handler(servedClient, ^(xpc_object_t event) {});
+		xpc_connection_resume(servedClient);
+		xpc_object_t servedRequest = xpc_dictionary_create(NULL, NULL, 0);
+		xpc_dictionary_set_string(servedRequest, "ping", "1");
+		dispatch_semaphore_t servedReplied = dispatch_semaphore_create(0);
+		__block bool servedGotReply = false;
+		xpc_connection_send_message_with_reply(servedClient, servedRequest, queue, ^(xpc_object_t reply) {
+			servedGotReply = xpc_get_type(reply) == XPC_TYPE_DICTIONARY;
+			dispatch_semaphore_signal(servedReplied);
+		});
+		CHECK(dispatch_semaphore_wait(servedReplied, dispatch_time(DISPATCH_TIME_NOW, 5 * NSEC_PER_SEC)) == 0);
+		CHECK(servedGotReply);
+		xpc_release(servedRequest);
+
+		// These keys and values are emitted by the iOS 26.5 simulated device. The host reply identifies the real
+		// Metal device and gives subsequent resource requests a stable process reference.
+		xpc_object_t handshake = xpc_dictionary_create(NULL, NULL, 0);
+		xpc_dictionary_set_uint64(handshake, "messageType", 0);
+		xpc_dictionary_set_uint64(handshake, "connectionType", 0);
+		xpc_dictionary_set_uint64(handshake, "processRef", 0);
+		xpc_dictionary_set_uint64(handshake, "version", 1);
+		xpc_object_t handshakeReply = sendRequest(servedClient, queue, handshake);
+		uint64_t processRef = 0;
+		uint64_t registryID = 0;
+		CHECK(handshakeReply != NULL);
+		if (handshakeReply) {
+			CHECK(xpc_get_type(handshakeReply) == XPC_TYPE_DICTIONARY);
+			CHECK(xpc_dictionary_get_uint64(handshakeReply, "version") == 1);
+			processRef = xpc_dictionary_get_uint64(handshakeReply, "processRef");
+			registryID = xpc_dictionary_get_uint64(handshakeReply, "registryID");
+			CHECK(processRef != 0);
+			CHECK(registryID != 0);
+			xpc_release(handshakeReply);
+		}
+		xpc_release(handshake);
+
+		// The resource connection presents the process reference returned to the main connection and must resolve to
+		// the same application context and Metal device.
+		xpc_connection_t resourceClient = xpc_connection_create_from_endpoint(servedEndpoint);
+		xpc_connection_set_event_handler(resourceClient, ^(xpc_object_t event) {});
+		xpc_connection_resume(resourceClient);
+		xpc_object_t resourceHandshake = xpc_dictionary_create(NULL, NULL, 0);
+		xpc_dictionary_set_uint64(resourceHandshake, "messageType", 0);
+		xpc_dictionary_set_uint64(resourceHandshake, "connectionType", 1);
+		xpc_dictionary_set_uint64(resourceHandshake, "processRef", processRef);
+		xpc_dictionary_set_uint64(resourceHandshake, "version", 1);
+		xpc_object_t resourceReply = sendRequest(resourceClient, queue, resourceHandshake);
+		CHECK(resourceReply != NULL);
+		if (resourceReply) {
+			CHECK(xpc_dictionary_get_uint64(resourceReply, "processRef") == processRef);
+			CHECK(xpc_dictionary_get_uint64(resourceReply, "registryID") == registryID);
+			xpc_release(resourceReply);
+		}
+		xpc_release(resourceHandshake);
+
+		// Queue creation is the next observed operation. Echoing the client reference confirms that the queue was
+		// registered successfully instead of merely receiving the old catch-all empty reply.
+		xpc_object_t queueRequest = xpc_dictionary_create(NULL, NULL, 0);
+		xpc_dictionary_set_uint64(queueRequest, "messageType", 7);
+		xpc_dictionary_set_uint64(queueRequest, "commandQueueRef", 41);
+		xpc_dictionary_set_uint64(queueRequest, "maxCommandBufferCount", 64);
+		xpc_object_t queueReply = sendRequest(resourceClient, queue, queueRequest);
+		CHECK(queueReply != NULL);
+		if (queueReply) {
+			CHECK(xpc_get_type(queueReply) == XPC_TYPE_DICTIONARY);
+			CHECK(xpc_dictionary_get_uint64(queueReply, "commandQueueRef") == 41);
+			CHECK(xpc_dictionary_get_string(queueReply, "error") == NULL);
+			xpc_release(queueReply);
+		}
+		xpc_release(queueRequest);
+		xpc_connection_cancel(resourceClient);
+		xpc_connection_cancel(servedClient);
+		xpc_connection_cancel(served);
 	}
 	printf("%s\n", failures ? "FAILED" : "PASSED");
 	return failures ? 1 : 0;
