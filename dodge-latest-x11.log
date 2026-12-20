@@ -1,0 +1,8 @@
+Setting up a new Darling prefix at /home/cristi/tmp-opencode/metal-resume/latest-original-x11-prefix
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+2026-10-08 11:22:55.486 DodgeDanger[4123512:3e8] MapNotify
+2026-10-08 11:22:55.486 DodgeDanger[4123512:3e8] VisibilityNotify
+2026-10-08 11:22:55.489 DodgeDanger[4123512:3e8] EnterNotify
+2026-10-08 11:22:55.489 DodgeDanger[4123512:3e8] FocusOut
+2026-10-08 11:22:55.492 DodgeDanger[4123512:3e8] FocusIn

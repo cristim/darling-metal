@@ -1,0 +1,504 @@
+Setting up a new Darling prefix at /home/cristi/tmp-opencode/metal-resume/latest-sky-x11-prefix
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+Forward invocation was invoked with 6 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.587 SkyCheckers[4125973:3e8] Stub called: initWithCommonFormat:sampleRate:channels:interleaved: in <AVAudioFormat: 0x5050c1d50>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.587 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c26c0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.587 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.588 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x50509e490>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.588 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.589 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050834a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.589 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.589 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bec40>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.589 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.590 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c3320>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.590 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.590 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a52d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.590 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.591 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c07a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.591 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.591 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x505082170>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.592 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.592 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bacd0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.592 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.592 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x505085d70>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.593 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.593 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050af180>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.593 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.593 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b85f0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.594 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.594 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bcbc0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.594 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.594 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b1c30>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.595 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.595 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a77f0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.595 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.596 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a07a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.596 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.596 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bf020>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.596 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.597 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050912f0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.597 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.597 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b1550>
+NSForwardSignatureError: invoked with 6 args, but 2 expected. Selector initWithCommonFormat:sampleRate:channels:interleaved:, class AVAudioFormat
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args,Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.598 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.598 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a63f0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.598 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.598 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b1b70>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.599 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.599 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bcfc0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.599 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.599 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a9630>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.600 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.600 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c6600>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.600 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.600 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050924b0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.601 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.601 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c3010>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.601 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.602 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x505089a00>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.602 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.602 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x505097690>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.602 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.603 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050a4350>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.603 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.603 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b0240>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.603 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.604 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b2e30>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.604 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.604 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b5bd0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.604 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.605 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b3ed0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.605 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.605 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ac590>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.606 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.607 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b89a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.607 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.607 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c7d50>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.608 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.608 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c1a90>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.608 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.609 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bbbd0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.609 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+ but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invForward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.609 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bc140>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.609 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.610 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x50509d710>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.610 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.610 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050acf10>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.611 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.611 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ad410>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.612 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.612 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050adb80>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.612 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.612 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050aef20>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.613 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.613 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b21a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.613 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.614 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b4810>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.614 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.614 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b4ed0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.615 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.615 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b5110>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.615 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.616 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b7030>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.616 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.617 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b73b0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.617 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.617 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b77c0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.618 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.618 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050b9620>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.618 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.619 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ba940>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.619 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.619 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bb880>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.619 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.620 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050bb840>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.620 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.620 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c3f70>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.621 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.621 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c4180>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.621 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.622 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c4f40>
+oked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwarForward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.622 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.622 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c61a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.623 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.623 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c7520>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.623 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.623 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c79c0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.624 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.624 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c7840>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.625 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.625 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050c8080>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.625 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.625 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cbee0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.626 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.626 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cc130>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.626 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.626 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cc5c0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.627 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.627 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ccd90>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.628 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.628 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cd2c0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.628 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.628 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cd6d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.629 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.629 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cdb60>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.629 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.629 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cdff0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.630 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.630 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ce480>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.630 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.630 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050ce910>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.631 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.631 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x50509de90>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.631 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.632 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cf170>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.632 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.632 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cf600>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.632 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.633 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cfa90>
+dSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudForward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.633 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.633 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050cff20>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.633 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.634 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050d05f0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.634 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.634 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050d0a80>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.635 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.635 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050d0f10>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.635 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.635 SkyCheckers[4125973:3e8] Stub called: setVolume: in <AVAudioPlayerNode: 0x5050d13a0>
+Forward invocation was invoked with 3 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.636 SkyCheckers[4125973:3e8] Stub called: attachNode: in <AVAudioEngine: 0x5050851d0>
+Forward invocation was invoked with 4 arguments but claims by signature to respond to 2 arguments, break on __NSForwardSignatureError to debug
+2026-10-08 11:25:29.636 SkyCheckers[4125973:3e8] Stub called: initForReading:error: in <AVAudioFile: 0x5050d16e0>
+2026-10-08 11:25:29.636 SkyCheckers[4125973:3e8] Failed to initialize audio file with error: (null)
+Iridium: translation failed: unsupported LLVM value kind 10
+Failed to find default metal library
+ioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector setVolume:, class AVAudioPlayerNode
+NSForwardSignatureError: invoked with 3 args, but 2 expected. Selector attachNode:, class AVAudioEngine
+NSForwardSignatureError: invoked with 4 args, but 2 expected. Selector initForReading:error:, class AVAudioFile
