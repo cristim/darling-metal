@@ -1,3 +1,4 @@
+// CFLAGS: -I src/external/metal/include -fno-objc-arc -framework Foundation -framework Metal -framework MetalPerformanceShaders -Wno-deprecated-declarations -Wno-nullability-completeness
 // SPDX-FileCopyrightText: 2026 Lubos Dolezel
 // SPDX-License-Identifier: MPL-2.0
 //
@@ -69,6 +70,11 @@ int main(void) {
         MPSImageGaussianBlur *blur = [[[MPSImageGaussianBlur alloc] initWithDevice:device sigma:1.0f] autorelease];
         CHECK(blur.sigma == 1.0f && blur.device == device, "sigma and device are kept");
         CHECK([[blur copy] sigma] == 1.0f, "a copy keeps the sigma");
+        blur.offset = (MPSOffset){ 1, 2, 0 };
+        MPSImageGaussianBlur *onDevice = [[blur copyWithZone:nil device:device] autorelease];
+        CHECK(onDevice.sigma == 1.0f && onDevice.device == device && onDevice.offset.y == 2,
+              "a copy for a device keeps the sigma and offset");
+        blur.offset = (MPSOffset){ 0, 0, 0 };
 
         BOOL refused = NO;
         @try {
